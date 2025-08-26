@@ -1,0 +1,54 @@
+1. DevOps adalah metode kerja yang menggabungkan tim pengembang perangkat lunak (Development) dan tim operasional (Operations) agar lebih cepat dan efisien dalam membangun, menguji, dan merilis software. Tujuannya adalah meningkatkan kualitas, kecepatan, dan stabilitas layanan dengan cara otomatisasi, pemantauan, dan kolaborasi yang lebih baik.
+
+2. Service Level Management (SLM)
+Proses untuk mengelola kualitas layanan agar sesuai dengan kebutuhan pelanggan.
+Bertanggung jawab atas pembuatan, pemantauan, dan evaluasi SLA.
+
+Service Level Agreement (SLA)
+Dokumen yang berisi kesepakatan mengenai tingkat layanan yang harus dipenuhi oleh penyedia layanan.
+Berisi target layanan, standar kualitas, dan konsekuensi jika layanan tidak sesuai.
+
+jadi SLM adalah cara mengelola layanan, sedangkan SLA adalah dokumen yang menetapkan aturan dan target layanan.
+
+3.Service Level Agreement (SLA) - Internet Cabang Perusahaan ABC
+-Pihak yang Terlibat:
+Penyedia Layanan: PT indo persada Network
+Pelanggan: PT widya perkasa TBK
+-Layanan yang Dicakup:
+Koneksi internet 100 Mbps dedicated
+Dukungan teknis 24/7
+
+
+4. Target SLA:
+
+Parameter	        Target
+Uptime	                99,5% per bulan
+Latensi	                ≤ 50 ms
+Packet Loss	        ≤ 1%
+Waktu Respon Gangguan	Maks. 30 menit
+Waktu Perbaikan (MTTR)	Maks. 4 jam
+
+- Penalti Jika SLA Tidak Tercapai:
+
+Uptime < 99,5% → Diskon 10% biaya bulanan.
+Uptime < 98% → Diskon 20% biaya bulanan.
+Perbaikan lebih dari 4 jam → Kompensasi Rp100.000 per jam keterlambatan.
+Gangguan lebih dari 3 kali/bulan (durasi > 2 jam) → Pelanggan bisa memutus kontrak tanpa denda.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Baris tambahan.

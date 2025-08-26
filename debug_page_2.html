@@ -1,0 +1,3333 @@
+<!--
+# ===============================
+# Classic SLiMS Template
+# ===============================
+# @Author: Waris Agung Widodo
+# @Email:  ido.alit@gmail.com
+# @Date:   2018-01-23T11:25:57+07:00
+# @Last modified by:   Waris Agung Widodo
+# @Last modified time: 2019-01-03T11:25:57+07:00
+-->
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   The Lantern of Knowledge | STT NF Library
+  </title>
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+   <meta content="no-cache" http-equiv="Pragma">
+    <meta content="no-store, no-cache, must-revalidate, post-check=0, pre-check=0" http-equiv="Cache-Control">
+     <meta content="Sat, 26 Jul 1997 05:00:00 GMT" http-equiv="Expires"/>
+     <meta content="index, follow" name="robots"/>
+     <meta content="The Lantern of Knowledge | STT NF Library" name="description"/>
+     <meta content="The Lantern of Knowledge" name="keywords"/>
+     <meta content="width=device-width, height=device-height, initial-scale=1" name="viewport"/>
+     <meta content="SLiMS 9 (Bulian)" name="generator"/>
+     <meta content="#000" name="theme-color"/>
+     <meta content="id_ID" property="og:locale">
+      <meta content="book" property="og:type">
+       <meta content="The Lantern of Knowledge | STT NF Library" property="og:title">
+        <meta content="The Lantern of Knowledge" property="og:description">
+         <meta content="//library.nurulfikri.ac.id%2Findex.php%3Fkeywords%3Dlinux%26search%3Dsearch%26page%3D2" property="og:url">
+          <meta content="STT NF Library" property="og:site_name">
+           <meta content="//library.nurulfikri.ac.id/template/default/img/logo.png" property="og:image"/>
+           <meta content="summary" name="twitter:card"/>
+           <meta content="//library.nurulfikri.ac.id%2Findex.php%3Fkeywords%3Dlinux%26search%3Dsearch%26page%3D2" name="twitter:url">
+            <meta content="The Lantern of Knowledge | STT NF Library" name="twitter:title"/>
+            <meta content="//library.nurulfikri.ac.id/template/default/img/logo.png" property="twitter:image"/>
+            <!-- // load bootstrap style -->
+            <link href="template/default/assets/css/bootstrap.min.css" rel="stylesheet"/>
+            <!-- // font awesome -->
+            <link href="template/default/assets/plugin/font-awesome/css/fontawesome-all.min.css" rel="stylesheet"/>
+            <!-- Tailwind CSS -->
+            <link href="template/default/assets/css/tailwind.min.css" rel="stylesheet"/>
+            <!-- Vegas CSS -->
+            <link href="template/default/assets/plugin/vegas/vegas.min.css" rel="stylesheet"/>
+            <link href="/js/toastr/toastr.min.css?31084137" rel="stylesheet" type="text/css">
+             <!-- SLiMS CSS -->
+             <link href="/js/colorbox/colorbox.css" rel="stylesheet"/>
+             <!-- // Flag css -->
+             <link href="template/default/assets/css/flag-icon.min.css" rel="stylesheet"/>
+             <!-- // my custom style -->
+             <link href="template/default/assets/css/style.css?v=20250528-084137" rel="stylesheet"/>
+             <link href="sttnf.ico" rel="shortcut icon" type="image/x-icon">
+              <!-- // load vue js -->
+              <script src="template/default/assets/js/vue.min.js">
+              </script>
+              <!-- // load jquery library -->
+              <script src="template/default/assets/js/jquery.min.js">
+              </script>
+              <!-- // load popper javascript -->
+              <script src="template/default/assets/js/popper.min.js">
+              </script>
+              <!-- // load bootstrap javascript -->
+              <script src="template/default/assets/js/bootstrap.min.js">
+              </script>
+              <!-- // load vegas javascript -->
+              <script src="template/default/assets/plugin/vegas/vegas.min.js">
+              </script>
+              <script src="/js/toastr/toastr.min.js">
+              </script>
+              <!-- // load SLiMS javascript -->
+              <script src="/js/colorbox/jquery.colorbox-min.js">
+              </script>
+              <script src="/js/gui.js">
+              </script>
+              <script src="/js/fancywebsocket.js">
+              </script>
+             </link>
+            </link>
+           </meta>
+          </meta>
+         </meta>
+        </meta>
+       </meta>
+      </meta>
+     </meta>
+    </meta>
+   </meta>
+  </meta>
+ </head>
+ <body class="bg-grey-lightest">
+  <div class="result-search">
+   <section id="section1 container-fluid">
+    <header class="c-header">
+     <div class="mask">
+     </div>
+     <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+      <a class="navbar-brand inline-flex items-center" href="index.php">
+       <img class="h-10 w-15" src="images/default/logo.png"/>
+       <div class="inline-flex flex-col leading-tight ml-2">
+        <h1 class="text-lg m-0 p-0">
+         STT NF Library
+        </h1>
+        <h2 class="text-sm lead m-0 p-0">
+         The Lantern of Knowledge
+        </h2>
+       </div>
+      </a>
+      <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-target="#navbarSupportedContent" data-toggle="collapse" type="button">
+       <span class="navbar-toggler-icon">
+       </span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+       <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+         <a class="nav-link" href="index.php">
+          Beranda
+         </a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link" href="index.php?p=libinfo">
+          Informasi
+         </a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link" href="index.php?p=news">
+          Berita
+         </a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link" href="index.php?p=help">
+          Bantuan
+         </a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link" href="index.php?p=librarian">
+          Pustakawan
+         </a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link" href="index.php?p=member">
+          Area Anggota
+         </a>
+        </li>
+        <li class="nav-item dropdown">
+         <a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle cursor-pointer" data-toggle="dropdown" id="languageMenuButton" type="button">
+          <span class="flag-icon flag-icon-id" style="border-radius: 2px;">
+          </span>
+         </a>
+         <div aria-labelledby="dropdownMenuButton" class="dropdown-menu bg-grey-lighter dropdown-menu-lg-right">
+          <h6 class="dropdown-header">
+           Pilih Bahasa :
+          </h6>
+          <a class="dropdown-item" href="index.php?select_lang=ar_SA">
+           <span class="flag-icon flag-icon-sa mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Arab
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=bn_BD">
+           <span class="flag-icon flag-icon-bd mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Bengal
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=pt_BR">
+           <span class="flag-icon flag-icon-br mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Brazil Portugis
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=en_US">
+           <span class="flag-icon flag-icon-us mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Inggris
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=es_ES">
+           <span class="flag-icon flag-icon-es mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Spanyol
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=de_DE">
+           <span class="flag-icon flag-icon-de mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Jerman
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=id_ID">
+           <span class="flag-icon flag-icon-id mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Indonesia
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=ja_JP">
+           <span class="flag-icon flag-icon-jp mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Jepang
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=my_MY">
+           <span class="flag-icon flag-icon-my mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Melayu
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=fa_IR">
+           <span class="flag-icon flag-icon-ir mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Persia
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=ru_RU">
+           <span class="flag-icon flag-icon-ru mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Rusia
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=th_TH">
+           <span class="flag-icon flag-icon-th mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Thailand
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=tr_TR">
+           <span class="flag-icon flag-icon-tr mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Turki
+          </a>
+          <a class="dropdown-item" href="index.php?select_lang=ur_PK">
+           <span class="flag-icon flag-icon-pk mr-2" style="border-radius: 2px;">
+           </span>
+           Bahasa Urdu
+          </a>
+         </div>
+        </li>
+       </ul>
+      </div>
+     </nav>
+    </header>
+    <div class="search" id="search-wraper" xmlns:v-bind="http://www.w3.org/1999/xhtml">
+     <div class="container">
+      <div class="row">
+       <div class="col-lg-8 mx-auto">
+        <div class="card border-0 shadow">
+         <div class="card-body">
+          <form @submit.prevent="searchSubmit" action="index.php" class="" method="get">
+           <input name="search" type="hidden" value="search"/>
+           <input @blur="searchOnBlur" @focus="searchOnFocus" autocomplete="off" class="input-transparent w-100" id="search-input" name="keywords" placeholder="Masukkan kata kunci untuk mencari koleksi..." ref="keywords" type="text" v-model.trim="keywords" value="linux">
+           </input>
+          </form>
+         </div>
+        </div>
+        <transition name="slide-fade">
+         <div class="advanced-wraper shadow mt-4" id="advanced-wraper" v-click-outside="hideSearch" v-if="show">
+          <p class="label mb-2">
+           Pencarian berdasarkan :
+           <i @click="hideSearch" class="far fa-times-circle float-right text-danger cursor-pointer">
+           </i>
+          </p>
+          <div class="d-flex flex-wrap">
+           <a @click="searchOnClick('keywords')" class="btn mr-2 mb-2" v-bind:class="{'btn-primary text-white': searchBy === 'keywords', 'btn-outline-secondary': searchBy !== 'keywords' }">
+            SEMUA
+           </a>
+           <a @click="searchOnClick('author')" class="btn mr-2 mb-2" v-bind:class="{'btn-primary text-white': searchBy === 'author', 'btn-outline-secondary': searchBy !== 'author' }">
+            Pengarang
+           </a>
+           <a @click="searchOnClick('subject')" class="btn mr-2 mb-2" v-bind:class="{'btn-primary text-white': searchBy === 'subject', 'btn-outline-secondary': searchBy !== 'subject' }">
+            Subjek
+           </a>
+           <a @click="searchOnClick('isbn')" class="btn mr-2 mb-2" v-bind:class="{'btn-primary text-white': searchBy === 'isbn', 'btn-outline-secondary': searchBy !== 'isbn' }">
+            ISBN/ISSN
+           </a>
+           <button class="btn btn-light mr-2 mb-2" disabled="">
+            ATAU COBA
+           </button>
+           <a class="btn btn-outline-primary mr-2 mb-2" data-target="#adv-modal" data-toggle="modal">
+            Pencarian Spesifik
+           </a>
+          </div>
+          <p class="label mt-4" v-if="lastKeywords.length &gt; 0">
+           Pencarian terakhir:
+          </p>
+          <a :href="`index.php?${tmpObj[k].searchBy}=${tmpObj[k].text}&amp;search=search`" :key="k" class="flex items-center justify-between py-1 text-decoration-none text-grey-darkest hover:text-blue" v-for="k in lastKeywords">
+           <span>
+            <i class="far fa-clock text-grey-dark mr-2">
+            </i>
+            <span class="italic text-sm">
+             {{tmpObj[k].text}}
+            </span>
+           </span>
+           <i class="fas fa-angle-right text-grey-dark">
+           </i>
+          </a>
+         </div>
+        </transition>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="container mt-5">
+    <div class="row">
+     <div class="col-md-8">
+      <div class="wraper">
+       <div class="biblioPaging">
+        <span class="pagingList">
+         <a class="first_link" href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          Hal. Awal
+         </a>
+         <a class="prev_link" href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          Sebelumnya
+         </a>
+         <a href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          1
+         </a>
+         <b>
+          2
+         </b>
+         <a href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          3
+         </a>
+         <a class="next_link" href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          Berikutnya
+         </a>
+         <a class="last_link" href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          Hal. Akhir
+         </a>
+        </span>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fpanduan_praktis_menggunakan_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=427&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Panduan praktis menggunakan linux bagi pengguna windows
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Latumahina%2C+Donald+Alexander&amp;search=Search" itemprop="name" property="name">
+             Latumahina, Donald Alexander
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-4351-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              x, 197p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 LAT p
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-427">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-4351-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              x, 197p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 LAT p
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="427">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=427&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=427&amp;keywords=linux" target="_blank" title="Sitasi untuk: Panduan praktis menggunakan linux bagi pengguna wi">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fdebain_gnu_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=416&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Debian GNU / Linux
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Azikin%2C+Askari&amp;search=Search" itemprop="name" property="name">
+             Azikin, Askari
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              978-602-8758-28-4
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xiv, 624p.: bibl. : il. ; 24 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 AZI d
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-416">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              978-602-8758-28-4
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xiv, 624p.: bibl. : il. ; 24 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 AZI d
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="416">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=416&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=416&amp;keywords=linux" target="_blank" title="Sitasi untuk: Debian GNU / Linux">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fmembangun_vpn_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=405&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Membangun vpn linux secara cepat
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Wendy%2C+Aris.&amp;search=Search" itemprop="name" property="name">
+             Wendy, Aris.
+            </a>
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Ahmad+SS+Ramadhana&amp;search=Search" itemprop="name" property="name">
+             Ahmad SS Ramadhana
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-731-690-4
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xi, 96p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 WEN m
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-405">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-731-690-4
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xi, 96p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 WEN m
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="405">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=405&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=405&amp;keywords=linux" target="_blank" title="Sitasi untuk: Membangun vpn linux secara cepat">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fpedoman_membangun_server_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=196&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Pedoman membangun server linux untuk sekolah dan usaha kecil menengah
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Purbo%2C+Onno+W&amp;search=Search" itemprop="name" property="name">
+             Purbo, Onno W
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-846-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              viii, 168p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 PUR p 1
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-196">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-846-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              viii, 168p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 PUR p 1
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               5
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="196">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=196&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=196&amp;keywords=linux" target="_blank" title="Sitasi untuk: Pedoman membangun server linux untuk sekolah dan u">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fmenggunakan_linux_blankon_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=395&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Menggunakan linux blankon 1.0
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Sugiarti&amp;search=Search" itemprop="name" property="name">
+             Sugiarti
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523707-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 128p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 SUG m
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-395">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523707-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 128p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 SUG m
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="395">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=395&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=395&amp;keywords=linux" target="_blank" title="Sitasi untuk: Menggunakan linux blankon 1.0">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Flinux_network_%28Small%29_%282%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=373&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             linux network setup guide
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Koeswoyo%2C+Ari&amp;search=Search" itemprop="name" property="name">
+             Koeswoyo, Ari
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              82p.: il. ; 20 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 KOE l
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-373">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              82p.: il. ; 20 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 KOE l
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="373">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=373&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=373&amp;keywords=linux" target="_blank" title="Sitasi untuk: linux network setup guide">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Flinux_untuk_bisnis_%28Small%29_%282%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=372&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             linux untuk bisnis berbasis jaringan
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Tharom%2C+Tabratas&amp;search=Search" itemprop="name" property="name">
+             Tharom, Tabratas
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3262-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xiii, 188p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 THA i
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-372">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3262-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xiii, 188p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 THA i
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="372">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=372&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=372&amp;keywords=linux" target="_blank" title="Sitasi untuk: linux untuk bisnis berbasis jaringan">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2F&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=371&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             System administering redhat linux
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Aji%2C+R.+Kresno&amp;search=Search" itemprop="name" property="name">
+             Aji, R. Kresno
+            </a>
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Agus+Hartanto&amp;search=Search" itemprop="name" property="name">
+             Agus Hartanto
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-4348-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xix, 408p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 AJI p
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-371">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-4348-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xix, 408p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 AJI p
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="371">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=371&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=371&amp;keywords=linux" target="_blank" title="Sitasi untuk: System administering redhat linux">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fmandriva_linux_2006_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=368&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Mandriva linux 2006
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Ishami%2C+Ari&amp;search=Search" itemprop="name" property="name">
+             Ishami, Ari
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-813-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              v, 168p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 ISH m
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-368">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-813-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              v, 168p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 ISH m
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="368">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=368&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=368&amp;keywords=linux" target="_blank" title="Sitasi untuk: Mandriva linux 2006">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Ftip_and_trik_mengkonfigurasi_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=359&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Tip dan trik mengkonfigurasi dan mengoptimalkan linux redhat server
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Lin%2C+Han&amp;search=Search" itemprop="name" property="name">
+             Lin, Han
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-2311-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              ix, 112p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 LIN t
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-359">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-2311-9
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              ix, 112p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 LIN t
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="359">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=359&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=359&amp;keywords=linux" target="_blank" title="Sitasi untuk: Tip dan trik mengkonfigurasi dan mengoptimalkan li">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fpemrograman_port_paralel_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=358&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Pemrograman port paralel dengan GCC/linux dan gambas
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Mubarok%2C+M.+Husna.&amp;search=Search" itemprop="name" property="name">
+             Mubarok, M. Husna.
+            </a>
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Yoyok+Bagiyo&amp;search=Search" itemprop="name" property="name">
+             Yoyok Bagiyo
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-763-685-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 153p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 MUB p
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-358">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-763-685-2
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 153p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 MUB p
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="358">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=358&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=358&amp;keywords=linux" target="_blank" title="Sitasi untuk: Pemrograman port paralel dengan GCC/linux dan gamb">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fmandriva_linux_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=256&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Mandriva linux limited edition 2005
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Rusmanto&amp;search=Search" itemprop="name" property="name">
+             Rusmanto
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-726-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 237p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 RUS m
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-256">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-523-726-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 237p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 RUS m
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="256">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=256&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=256&amp;keywords=linux" target="_blank" title="Sitasi untuk: Mandriva linux limited edition 2005">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fpanduan_lengkap_linux_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=230&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Panduan lengkap linux dekstop dengan suse 9.1 professional
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Wahana+komputer&amp;search=Search" itemprop="name" property="name">
+             Wahana komputer
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-731-680-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xi, 374p.: il. : 23 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 WAH p
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-230">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-731-680-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xi, 374p.: il. : 23 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 WAH p
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="230">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=230&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=230&amp;keywords=linux" target="_blank" title="Sitasi untuk: Panduan lengkap linux dekstop dengan suse 9.1 prof">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fmembuat_sendiri_warnet_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=229&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Membuat sendiri warung internet dengan server linux
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Aji%2C+R.+Kresno%2C+Agus+Hartanto%2C+R.+Ivan+Irawan&amp;search=Search" itemprop="name" property="name">
+             Aji, R. Kresno, Agus Hartanto, R. Ivan Irawan
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3760-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              x, 181p.: il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 AJI m
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-229">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3760-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              x, 181p.: il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.43 AJI m
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="229">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=229&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=229&amp;keywords=linux" target="_blank" title="Sitasi untuk: Membuat sendiri warung internet dengan server linu">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fopensuse_II.2_%28Small%29_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=227&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Opensuse II.2 linux untuk desktop and server
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Rusmanto&amp;search=Search" itemprop="name" property="name">
+             Rusmanto
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              978-979-078-044-6
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              ix, 150p.: il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 RUS o 1
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-227">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              978-979-078-044-6
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              ix, 150p.: il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.268 RUS o 1
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="227">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=227&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=227&amp;keywords=linux" target="_blank" title="Sitasi untuk: Opensuse II.2 linux untuk desktop and server">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fimplementasi_aplikasi_web_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=195&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Implementasi aplikasi web pada server linux
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Hendayun%2C+Mokhamad.%2C+Juliansyah%2C+Budi+Irawan&amp;search=Search" itemprop="name" property="name">
+             Hendayun, Mokhamad., Juliansyah, Budi Irawan
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-3338-55-5
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              viii, 264p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.262 HEN i
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-195">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-3338-55-5
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              viii, 264p.: bibl. : il. ; 21 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.262 HEN i
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="195">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=195&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=195&amp;keywords=linux" target="_blank" title="Sitasi untuk: Implementasi aplikasi web pada server linux">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2FE-Commerce_dengan_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=175&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             E-commerce dengan linux : web interaktif menggunakan mysql dan php
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Rahadyan%2C+Irfan+Dwi+Prastomo%2C+dkk&amp;search=Search" itemprop="name" property="name">
+             Rahadyan, Irfan Dwi Prastomo, dkk
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 183p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              006.754 RAH e
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-175">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              vii, 183p.: bibl. : il. ; 20,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              006.754 RAH e
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="175">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=175&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=175&amp;keywords=linux" target="_blank" title="Sitasi untuk: E-commerce dengan linux : web interaktif menggunak">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fopen_source_linux_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=176&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Buku pintar linux : open source linux membangun kekuatan baru teknologi infor…
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Indrajit%2C+Richardus+Eko.%2C+Tranggono+I.S+Turner%2C+Ardiansyah&amp;search=Search" itemprop="name" property="name">
+             Indrajit, Richardus Eko., Tranggono I.S Turner, Ardiansyah
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3287-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xx, 264p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 IND b
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-176">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3287-8
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xx, 264p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 IND b
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="176">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=176&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=176&amp;keywords=linux" target="_blank" title="Sitasi untuk: Buku pintar linux : open source linux membangun ke">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2F&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=170&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             The official red hat linux reference guide
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=TIM&amp;search=Search" itemprop="name" property="name">
+             TIM
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              1-58569-020-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xii, 503p.: app. : ind. : il. ; 23,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 TIM o
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-170">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              1-58569-020-1
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xii, 503p.: app. : ind. : il. ; 23,5 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 TIM o
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="170">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=170&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=170&amp;keywords=linux" target="_blank" title="Sitasi untuk: The official red hat linux reference guide">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="card item border-0 elevation-1 mb-6">
+        <div class="card-body">
+         <div class="row">
+          <div class="col-12 col-md-2">
+           <img alt="cover" class="img-fluid rounded" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fdesain_dan_implementasi_sistem_%28Small%29.jpg.jpg&amp;width=120"/>
+          </div>
+          <div class="col-8">
+           <h5>
+            <a class="card-link text-dark" href="/index.php?p=show_detail&amp;id=168&amp;keywords=linux" title="Tampilkan penjelasan lengkap untuk judul ini">
+             Buku pintar linux : desain dan implementasi sistem operasi linux
+            </a>
+           </h5>
+           <div class="d-flex authors flex-wrap py-2">
+            <a class="btn btn-outline-secondary btn-rounded" href="index.php?author=Indrajit%2C+Richardus+Eko.%2C+Bambang+N.+Prastowo.%2C+Dudy+Rudianto&amp;search=Search" itemprop="name" property="name">
+             Indrajit, Richardus Eko., Bambang N. Prastowo., Dudy Rudianto
+            </a>
+           </div>
+           <p>
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3761-6
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xx, 410p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 IND b
+             </dd>
+            </dl>
+           </p>
+           <div class="collapse py-2 collapse-detail" id="expand-168">
+            <dl class="row text-sm">
+             <dt class="col-sm-3">
+              Edisi
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              ISBN/ISSN
+             </dt>
+             <dd class="col-sm-9">
+              979-20-3761-6
+             </dd>
+             <dt class="col-sm-3">
+              Deskripsi Fisik
+             </dt>
+             <dd class="col-sm-9">
+              xx, 410p.: bibl. : il. ; 18 cm
+             </dd>
+             <dt class="col-sm-3">
+              Judul Seri
+             </dt>
+             <dd class="col-sm-9">
+              -
+             </dd>
+             <dt class="col-sm-3">
+              No. Panggil
+             </dt>
+             <dd class="col-sm-9">
+              005.74 IND b
+             </dd>
+            </dl>
+           </div>
+          </div>
+          <div class="col-2 hidden md:block">
+           <div class="card availability cursor-pointer">
+            <div class="card-body pt-3 pb-2 px-1">
+             <div class="d-flex availability-content flex-column">
+              <span class="label">
+               Ketersediaan
+              </span>
+              <span class="value">
+               1
+              </span>
+             </div>
+             <div class="add-to-chart align-items-center justify-content-center flex-column" data-biblio="168">
+              <span class="label">
+               Tambahkan ke dalam keranjang
+              </span>
+              <span class="value">
+               <i class="fas fa-plus">
+               </i>
+              </span>
+             </div>
+            </div>
+           </div>
+           <a class="btn btn-outline-primary btn-block mt-2 btn-sm" href="/index.php?p=show_detail&amp;id=168&amp;keywords=linux">
+            Tampilkan Detail
+           </a>
+           <a class="btn btn-outline-secondary btn-block mt-2 btn-sm openPopUp citationLink" href="/index.php?p=cite&amp;id=168&amp;keywords=linux" target="_blank" title="Sitasi untuk: Buku pintar linux : desain dan implementasi sistem">
+            Sitasi
+           </a>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="biblioPaging">
+        <span class="pagingList">
+         <a class="first_link" href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          Hal. Awal
+         </a>
+         <a class="prev_link" href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          Sebelumnya
+         </a>
+         <a href="/index.php?keywords=linux&amp;search=search&amp;page=1" target="_self">
+          1
+         </a>
+         <b>
+          2
+         </b>
+         <a href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          3
+         </a>
+         <a class="next_link" href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          Berikutnya
+         </a>
+         <a class="last_link" href="/index.php?keywords=linux&amp;search=search&amp;page=3" target="_self">
+          Hal. Akhir
+         </a>
+        </span>
+       </div>
+       <br/>
+      </div>
+     </div>
+     <div class="col-md-4">
+      <h4 class="mb-2">
+       Hasil Pencarian
+      </h4>
+      <div class="mb-4 text-sm">
+       <div class="search-found-info">
+        Ditemukan
+        <strong>
+         47
+        </strong>
+        dari pencarian Anda melalui kata kunci:
+        <strong class="search-found-info-keywords">
+         <span class="search-keyword-info" title="linux">
+          linux
+         </span>
+        </strong>
+       </div>
+       <div class="search-page-info">
+        Saat ini anda berada pada halaman
+        <strong>
+         2
+        </strong>
+        dari total
+        <strong>
+         3
+        </strong>
+        halaman
+       </div>
+       <div class="search-query-time">
+        Permintaan membutuhkan
+        <b>
+         0.00031
+        </b>
+        detik untuk selesai
+       </div>
+       <div>
+        <a class="xmlResultLink" href="index.php?resultXML=true&amp;keywords=linux&amp;search=search&amp;page=2" style="clear: both;" target="_blank" title="View Result in XML Format">
+         XML Result
+        </a>
+        <a class="jsonResultLink" href="index.php?JSONLD=true&amp;keywords=linux&amp;search=search&amp;page=2" style="clear: both;" target="_blank" title="View Result in JSON Format">
+         JSON Result
+        </a>
+       </div>
+      </div>
+      <hr/>
+      <h6 class="mb-2">
+       Saran
+      </h6>
+      <div class="card-list d-flex flex-column mb-4">
+       <div class="card sugestion border-0 elevation-1 mb-2">
+        <div class="card-body">
+         <div class="container-img elevation-2">
+          <img alt="image" class="img-fluid" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2Fkitab_hacker_%28Small%29.jpg.jpg&amp;width=120"/>
+         </div>
+         <div class="card-text title">
+          <a class="text-decoration-none text-grey-darker" href="/index.php?p=show_detail&amp;id=1727">
+           Kitab Hacker
+          </a>
+         </div>
+         <div class="card-text author">
+          <i>
+           Kurniawan, Dedik
+          </i>
+         </div>
+        </div>
+       </div>
+       <div class="card sugestion border-0 elevation-1 mb-2">
+        <div class="card-body">
+         <div class="container-img elevation-2">
+          <img alt="image" class="img-fluid" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2F&amp;width=120"/>
+         </div>
+         <div class="card-text title">
+          <a class="text-decoration-none text-grey-darker" href="/index.php?p=show_detail&amp;id=3461">
+           Rancang Bangun Website E-Kantin Inovasi dalam Sistem Jual Beli Makanan dan Minuman Menggunakan Framework Laravel: Studi Kasus Kantin STT Terpadu Nurul Fikri
+          </a>
+         </div>
+         <div class="card-text author">
+          <i>
+           Irham, Muhammad
+          </i>
+         </div>
+        </div>
+       </div>
+       <div class="card sugestion border-0 elevation-1 mb-2">
+        <div class="card-body">
+         <div class="container-img elevation-2">
+          <img alt="image" class="img-fluid" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2F40797449.jpg.jpg&amp;width=120"/>
+         </div>
+         <div class="card-text title">
+          <a class="text-decoration-none text-grey-darker" href="/index.php?p=show_detail&amp;id=2649">
+           Ivanna
+          </a>
+         </div>
+         <div class="card-text author">
+          <i>
+           Saraswati, Risa
+          </i>
+         </div>
+        </div>
+       </div>
+       <div class="card sugestion border-0 elevation-1 mb-2">
+        <div class="card-body">
+         <div class="container-img elevation-2">
+          <img alt="image" class="img-fluid" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2FProblematika_Madrasah_%28Small%29.jpg.jpg&amp;width=120"/>
+         </div>
+         <div class="card-text title">
+          <a class="text-decoration-none text-grey-darker" href="/index.php?p=show_detail&amp;id=1250">
+           Problematika madrasah era otonomi daerah
+          </a>
+         </div>
+         <div class="card-text author">
+          <i>
+           Siregar, Imran, Umul Hidayati
+          </i>
+         </div>
+        </div>
+       </div>
+       <div class="card sugestion border-0 elevation-1 mb-2">
+        <div class="card-body">
+         <div class="container-img elevation-2">
+          <img alt="image" class="img-fluid" src="./lib/minigalnano/createthumb.php?filename=..%2F..%2Fimages%2Fdocs%2F&amp;width=120"/>
+         </div>
+         <div class="card-text title">
+          <a class="text-decoration-none text-grey-darker" href="/index.php?p=show_detail&amp;id=2057">
+           Pengembangan sistem pembelajaran secara online pada Sekolah Sumbangsih Jakarta
+          </a>
+         </div>
+         <div class="card-text author">
+          <i>
+           Suhendi
+          </i>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  <footer class="py-4 bg-grey-darkest text-grey-lighter">
+   <div class="container">
+    <div class="row py-4">
+     <div class="col-md-3">
+      <img class="h-16 mb-2" src="images/default/logo.png"/>
+      <div class="mb-4">
+       STT NF Library
+      </div>
+      <ul class="list-reset">
+       <li>
+        <a class="text-light" href="index.php?p=libinfo">
+         Informasi
+        </a>
+       </li>
+       <li>
+        <a class="text-light" href="index.php?p=services">
+         Layanan
+        </a>
+       </li>
+       <li>
+        <a class="text-light" href="index.php?p=librarian">
+         Pustakawan
+        </a>
+       </li>
+       <li>
+        <a class="text-light" href="index.php?p=member">
+         Area Anggota
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="col-md-5 pt-8 md:pt-0">
+      <h4 class="mb-4">
+       Tentang Kami
+      </h4>
+      <p>
+       Sekolah Tinggi Teknologi Terpadu Nurul Fikri (populer disebut STT-NF) merupakan perguruan tinggi yang memadukan keilmuan praktis di bidang teknologi informasi dengan pengembangan kepribadian islami, kompeten dan berkarakter.
+      </p>
+     </div>
+     <div class="col-md-4 pt-8 md:pt-0">
+      <h4 class="mb-4">
+       Cari
+      </h4>
+      <div class="mb-2">
+       masukkan satu atau lebih kata kunci dari judul, pengarang, atau subjek
+      </div>
+      <form action="index.php">
+       <div class="input-group mb-3">
+        <input aria-describedby="button-addon2" aria-label="Enter keywords" class="form-control" name="keywords" placeholder="Masukkan kata kunci" type="text"/>
+        <div class="input-group-append">
+         <button class="btn btn-primary" id="button-addon2" name="search" type="submit" value="search">
+          Cari Koleksi
+         </button>
+        </div>
+       </div>
+      </form>
+     </div>
+    </div>
+    <hr/>
+    <div class="flex font-thin text-sm">
+     <p class="flex-1">
+      © 2025 — Sekolah Tinggi Teknologi Terpadu Nurul Fikri
+     </p>
+     <div class="flex-1 text-right text-grey">
+      Ditenagai oleh
+      <code>
+       SLiMS
+      </code>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <!-- // Load modal -->
+  <div aria-hidden="true" aria-labelledby="exampleModalLabel" class="modal fade" id="exampleModal" role="dialog" tabindex="-1">
+   <div class="modal-dialog modal-lg" role="document">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="exampleModalLabel">
+       Pilih subjek yang menarik bagi Anda
+      </h5>
+      <button aria-label="Close" class="close" data-dismiss="modal" type="button">
+       <span aria-hidden="true">
+        ×
+       </span>
+      </button>
+     </div>
+     <div class="modal-body">
+      <ul class="topic d-flex flex-wrap justify-content-center p-0">
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=0&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/0-chemical.png" width="80">
+          Karya Umum
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=1&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/1-memory.png" width="80">
+          Filsafat
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=2&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/2-mosque.png" width="80">
+          Agama
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=3&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/3-diploma.png" width="80">
+          Ilmu-ilmu Sosial
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=4&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/4-translation.png" width="80">
+          Bahasa
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=5&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/5-math.png" width="80">
+          Ilmu-ilmu Murni
+         </img>
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=6&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/6-blackboard.png" width="80"/>
+         Ilmu-ilmu Terapan
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=7&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/7-quill.png" width="80"/>
+         Kesenian, Hiburan, dan Olahraga
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=8&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/8-books.png" width="80"/>
+         Kesusastraan
+        </a>
+       </li>
+       <li class="d-flex justify-content-center align-items-center m-2">
+        <a class="d-flex flex-column" href="index.php?callnumber=9&amp;search=search">
+         <img class="mb-3 mx-auto" src="template/default/assets/images/9-return-to-the-past.png" width="80"/>
+         Geografi dan Sejarah
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="modal-footer text-muted text-sm">
+      <div>
+       Icons made by
+       <a href="http://www.freepik.com" title="Freepik">
+        Freepik
+       </a>
+       from
+       <a href="https://www.flaticon.com/" title="Flaticon">
+        www.flaticon.com
+       </a>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="exampleModalLabel" class="modal fade" id="adv-modal" role="dialog" tabindex="-1">
+   <div class="modal-dialog modal-lg" role="document">
+    <form action="index.php" class="modal-content" method="get">
+     <div class="modal-header">
+      <h5 class="modal-title" id="exampleModalLabel">
+       Pencarian Spesifik
+      </h5>
+      <button aria-label="Close" class="close" data-dismiss="modal" type="button">
+       <span aria-hidden="true">
+        ×
+       </span>
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="row">
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-titles">
+          Judul
+         </label>
+         <input class="form-control" id="adv-titles" name="title" placeholder="Masukkan judul" type="text"/>
+        </div>
+       </div>
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-author">
+          Pengarang
+         </label>
+         <input class="form-control" id="adv-author" name="author" placeholder="Masukkan nama pengarang" type="text"/>
+        </div>
+       </div>
+      </div>
+      <div class="row">
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-subject">
+          Subjek
+         </label>
+         <input class="form-control" id="adv-subject" name="subject" placeholder="Masukkan subjek" type="text"/>
+        </div>
+       </div>
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-isbn">
+          ISBN/ISSN
+         </label>
+         <input class="form-control" id="adv-isbn" name="isbn" placeholder="Masukkan ISBN/ISSN" type="text"/>
+        </div>
+       </div>
+      </div>
+      <div class="row">
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-coll-type">
+          Tipe Koleksi
+         </label>
+         <select class="form-control" id="adv-coll-type" name="colltype">
+          <option value="0">
+           Semua Koleksi
+          </option>
+          <option value="Disertasi">
+           Disertasi
+          </option>
+          <option value="Jurnal">
+           Jurnal
+          </option>
+          <option value="Laporan PKL">
+           Laporan PKL
+          </option>
+          <option value="Prosiding">
+           Prosiding
+          </option>
+          <option value="Reference">
+           Reference
+          </option>
+          <option value="Tesis">
+           Tesis
+          </option>
+          <option value="Textbook">
+           Textbook
+          </option>
+          <option value="Tugas Akhir">
+           Tugas Akhir
+          </option>
+         </select>
+        </div>
+       </div>
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-location">
+          Lokasi
+         </label>
+         <select class="form-control" id="adv-location" name="location">
+          <option value="0">
+           Semua Lokasi
+          </option>
+          <option value="My Library">
+           My Library
+          </option>
+         </select>
+        </div>
+       </div>
+      </div>
+      <div class="row">
+       <div class="col">
+        <div class="form-group">
+         <label for="adv-gmd">
+          GMD
+         </label>
+         <select class="form-control" id="adv-gmd" name="gmd">
+          <option value="0">
+           Semua GMD/Media
+          </option>
+          <option value="">
+          </option>
+          <option value=". Widiyantoro">
+           . Widiyantoro
+          </option>
+          <option value="A.A. Anwar Prabu">
+           A.A. Anwar Prabu
+          </option>
+          <option value="Aan Merdeka;;">
+           Aan Merdeka;;
+          </option>
+          <option value="Abu;;">
+           Abu;;
+          </option>
+          <option value="Ally;;">
+           Ally;;
+          </option>
+          <option value="Ario;;">
+           Ario;;
+          </option>
+          <option value="Art Original">
+           Art Original
+          </option>
+          <option value="Cartographic Material">
+           Cartographic Material
+          </option>
+          <option value="CD-ROM">
+           CD-ROM
+          </option>
+          <option value="Chart">
+           Chart
+          </option>
+          <option value="Computer File">
+           Computer File
+          </option>
+          <option value="Computer Software">
+           Computer Software
+          </option>
+          <option value="data center">
+           data center
+          </option>
+          <option value="Digital Versatile Disc">
+           Digital Versatile Disc
+          </option>
+          <option value="Diorama">
+           Diorama
+          </option>
+          <option value="Electronic Resource">
+           Electronic Resource
+          </option>
+          <option value="Equipment">
+           Equipment
+          </option>
+          <option value="Felix;;">
+           Felix;;
+          </option>
+          <option value="Filmstrip">
+           Filmstrip
+          </option>
+          <option value="Flash Card">
+           Flash Card
+          </option>
+          <option value="Game">
+           Game
+          </option>
+          <option value="Globe">
+           Globe
+          </option>
+          <option value="Jeffrey;;">
+           Jeffrey;;
+          </option>
+          <option value="Jubilee;;">
+           Jubilee;;
+          </option>
+          <option value="Kit">
+           Kit
+          </option>
+          <option value="Lutfil Kirom;;">
+           Lutfil Kirom;;
+          </option>
+          <option value="Manuscript">
+           Manuscript
+          </option>
+          <option value="Map">
+           Map
+          </option>
+          <option value="Microform">
+           Microform
+          </option>
+          <option value="Microscope Slide">
+           Microscope Slide
+          </option>
+          <option value="Model">
+           Model
+          </option>
+          <option value="Motion Picture">
+           Motion Picture
+          </option>
+          <option value="Multimedia">
+           Multimedia
+          </option>
+          <option value="Music">
+           Music
+          </option>
+          <option value="O;;">
+           O;;
+          </option>
+          <option value="Picture">
+           Picture
+          </option>
+          <option value="Prasetya Ambang;;">
+           Prasetya Ambang;;
+          </option>
+          <option value="Realia">
+           Realia
+          </option>
+          <option value="Slide">
+           Slide
+          </option>
+          <option value="Sound Recording">
+           Sound Recording
+          </option>
+          <option value="Stuart.">
+           Stuart.
+          </option>
+          <option value="Technical Drawing">
+           Technical Drawing
+          </option>
+          <option value="Text">
+           Text
+          </option>
+          <option value="Todd;;">
+           Todd;;
+          </option>
+          <option value="Transparency">
+           Transparency
+          </option>
+          <option value="Type Buku">
+           Type Buku
+          </option>
+          <option value="Video Recording">
+           Video Recording
+          </option>
+          <option value="Yanti;;">
+           Yanti;;
+          </option>
+          <option value="Zainuddin S;;">
+           Zainuddin S;;
+          </option>
+         </select>
+        </div>
+       </div>
+       <div class="col">
+       </div>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-primary" name="search" type="submit" value="search">
+       Cari Koleksi
+      </button>
+     </div>
+    </form>
+   </div>
+  </div>
+  <!-- // Load highlight -->
+  <script src="/js/highlight.js">
+  </script>
+  <script>
+   $('.card-link, p, dl > dd').highlight(['linux']);
+  </script>
+  <!-- // load our vue app.js -->
+  <script src="template/default/assets/js/app.js?v=20250528-084137">
+  </script>
+  <script src="template/default/assets/js/app_jquery.js?v=20250528-084137">
+  </script>
+  <script>
+   $('.c-header, .vegas-slide').vegas({
+        delay: 5000,
+        timer: false,
+        transition: 'fade',
+        animation: 'none',
+        slides: [
+            { src: "template/default/assets/images/slide1.jpg" },
+            { src: "template/default/assets/images/slide2.jpg" },
+            { src: "template/default/assets/images/slide3.jpg" },
+            { src: "template/default/assets/images/slide4.jpg" }
+        ]
+    });
+  </script>
+ </body>
+</html>

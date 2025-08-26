@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Monitoring</title>
+    <meta http-equiv="refresh" content="10"> <!-- auto refresh setiap 10 detik -->
+    <style>
+        body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+        h1 { text-align: center; }
+        table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        th, td { padding: 12px; border: 1px solid #ddd; text-align: center; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+    <h1>Status Monitoring Komputer</h1>
+    <table>
+        <tr>
+            <th>Hostname</th>
+            <th>CPU (%)</th>
+            <th>Memory (%)</th>
+            <th>Disk (%)</th>
+            <th>Timestamp</th>
+        </tr>
+        {% for d in data %}
+        <tr>
+            <td>{{ d.hostname }}</td>
+            <td>{{ d.cpu }}</td>
+            <td>{{ d.memory }}</td>
+            <td>{{ d.disk }}</td>
+            <td>{{ d.timestamp }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
